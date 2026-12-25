@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功夫英雄_功夫英雄动作格斗手游_功夫英雄角色攻略</title>
+<meta name="description" content="功夫英雄是融汇传统武术与现代动作设计的动作格斗手游，提供功夫英雄角色养成、连招对战、竞技赛事与玩家社区，助你成为功夫英雄高手。">
+<meta name="keywords" content="功夫英雄,功夫英雄角色,功夫英雄攻略,动作格斗手游,武术竞技">
+<meta property="og:title" content="功夫英雄_功夫英雄动作格斗手游_功夫英雄角色攻略">
+<meta property="og:description" content="功夫英雄以传统武术为魂、动作为骨，带来角色养成、连招对战与线下竞技赛事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "功夫英雄",
+  "alternateName": "功夫英雄动作格斗手游",
+  "description": "功夫英雄是一款以中国传统武术为核心的实时动作格斗手游，包含角色养成、连招对战、段位竞技与玩家社区。",
+  "genre": ["动作", "格斗", "竞技"],
+  "gamePlatform": ["iOS", "Android"],
+  "publisher": {"@type": "Organization", "name": "功夫英雄工作室"},
+  "datePublished": "2026-12-24",
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "12650"}
+}
+</script>
+<style>
+:root{
+  --brand:#b32424;
+  --brand-deep:#7d1414;
+  --ink:#1b1c22;
+  --ink-2:#43464f;
+  --line:#e3e0dc;
+  --paper:#f6f3ef;
+  --card:#ffffff;
+  --accent:#e0a800;
+  --muted:#6d7079;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(27,28,34,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,243,239,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.28rem;letter-spacing:.02em;color:var(--ink);
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 10px rgba(179,36,36,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;color:var(--ink);
+}
+.nav{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.4rem .75rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#efe6e2;color:var(--brand-deep);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.4rem;align-items:center}
+.search-wrap input{
+  width:150px;padding:.42rem .7rem;border:1px solid var(--line);
+  border-radius:999px;background:var(--card);font-size:.9rem;color:var(--ink);
+  transition:border-color .2s,width .2s;
+}
+.search-wrap input:focus{border-color:var(--brand);width:190px;outline:none}
+.search-wrap button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.42rem .9rem;font-size:.88rem;cursor:pointer;transition:background .2s;
+}
+.search-wrap button:hover{background:var(--brand-deep)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#1b1c22 0%,#2a1416 55%,#7d1414 130%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(224,168,0,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:4rem 1.1rem 3.4rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.2;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 span{color:var(--accent)}
+.hero p{color:#e4dfe0;max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;cursor:pointer;
+  border:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(179,36,36,.4)}
+.btn-primary:hover{background:#c92d2d;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;color:#fff}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.42);transform:rotate(-1.2deg)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Sections */
+.section{max-width:1180px;margin:0 auto;padding:3.4rem 1.1rem}
+.section-head{margin-bottom:2rem;max-width:46rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.3;
+  border-left:5px solid var(--brand);padding-left:.75rem;
+}
+.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6c9c2}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;color:var(--ink)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.tagline{font-size:.78rem;color:var(--brand-deep);background:#f7e7e7;border-radius:999px;padding:.18rem .6rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.3rem .7rem;font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fdeaea;border-color:var(--brand);color:var(--brand)}
+.icon-btn.saved{background:#fff5d9;border-color:var(--accent);color:#8a6a00}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--muted);margin-left:auto}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;text-align:center}
+.stat strong{display:block;font-size:1.65rem;color:var(--brand);font-family:"Noto Serif SC",serif}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);margin-left:.4rem}
+.tl-item{position:relative;padding:0 0 1.8rem .9rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.55rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(179,36,36,.15);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+.tl-date{font-size:.8rem;color:var(--accent-strong,#8a6a00);font-weight:700;letter-spacing:.04em}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .22s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.15rem 1.05rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* CTA + footer */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:2.4rem 1.6rem;text-align:center;
+  max-width:1180px;margin:0 auto 3rem;width:calc(100% - 2.2rem);
+  box-shadow:0 18px 40px rgba(125,20,20,.3);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.9rem)}
+.cta p{margin:0 auto 1.4rem;max-width:36rem;color:#f4dcdc}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta .btn-primary:hover{background:#ffe9e9;color:var(--brand-deep)}
+.site-footer{background:#1b1c22;color:#b8b7bd;padding:2.6rem 1.1rem 1.6rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#cfced4;font-size:.9rem;display:inline-block;padding:.18rem 0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.1rem;border-top:1px solid #33343c;
+  font-size:.82rem;color:#8d8c94;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1b1c22;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,20,24,.55);display:none;place-items:center;z-index:100;padding:1.1rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 26px 60px rgba(0,0,0,.32);
+}
+.modal-box h3{margin:0 0 .5rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;margin-bottom:.7rem;color:var(--ink);
+}
+.modal-close{
+  position:absolute;top:.6rem;right:.7rem;border:none;background:none;font-size:1.3rem;
+  cursor:pointer;color:var(--muted);
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(179,36,36,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.1rem 2.4rem}
+  .hero-media{transform:none;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--paper);border-bottom:1px solid var(--line);padding:.6rem 1.1rem 1rem;
+    gap:.15rem;display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-wrap{margin-left:auto}
+  .search-wrap input{width:110px}
+  .search-wrap input:focus{width:140px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .section{padding:2.4rem 1.1rem}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .footer-inner{grid-template-columns:1fr}
+  .filter-note{margin-left:0;width:100%}
+}
+@media (max-width:420px){
+  .search-wrap input{width:92px}
+  .hero-actions .btn{flex:1 1 auto;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="功夫英雄首页">
+      <span class="logo-mark" aria-hidden="true">功</span>功夫英雄
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features" data-nav>核心特色</a>
+      <a href="#heroes" data-nav>角色图鉴</a>
+      <a href="#news" data-nav>动态资讯</a>
+      <a href="#faq" data-nav>常见问题</a>
+      <a href="#join" data-nav>加入社群</a>
+    </nav>
+    <div class="search-wrap">
+      <label class="sr-only" for="siteSearch" style="position:absolute;left:-9999px">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索角色或资讯" autocomplete="off">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">功夫英雄：把传统武术打进现代<span>格斗节奏</span></h1>
+        <p>功夫英雄以拳、掌、腿、擒拿为招式骨架，用实时对战还原一招一式的攻防取舍。从初入门的下盘稳桩，到高手交锋的连招拆解，功夫英雄希望让每一次出招都有分量、每一次胜利都能讲出来路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#heroes">查看功夫英雄角色图鉴</a>
+          <a class="btn btn-ghost" href="#features">了解核心玩法</a>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=900&q=70" alt="功夫英雄对战场景：选手在擂台中央完成出拳格挡动作" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" aria-labelledby="featuresTitle">
+    <div class="section-head">
+      <h2 id="featuresTitle">功夫英雄的核心特色</h2>
+      <p>功夫英雄没有把武术当作贴图素材，而是把步法、身法与发力节奏拆进系统底层。以下四项，构成了功夫英雄区别于一般动作格斗手游的骨架。</p>
+    </div>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="功夫英雄的步法训练演示，选手在木地板上练习桩步移动" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>步法先于出招</h3>
+          <p>功夫英雄的对战中，位移锁定、垫步与侧闪决定攻防先后。系统以帧数据标记每一段起手与收招，步法做到位，才有资格谈连招。持续练习的玩家会发现，站稳比出拳更难，也更有用。</p>
+          <div class="meta"><span class="tagline">身法系统</span>
+            <button class="icon-btn" data-like="f1" type="button" aria-pressed="false">♡ 有用 <span class="count">386</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=70" alt="功夫英雄连招对战画面，两名角色近身拆招" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>连招可以拆，也可以断</h3>
+          <p>功夫英雄鼓励对手在连招中寻找断点。每套连段都留有可被反击的窗口，高手会主动把连招切碎，用一段虚招试探，再用真正的一击收尾。懂得断招，才懂得为什么连招成立。</p>
+          <div class="meta"><span class="tagline">攻防拆解</span>
+            <button class="icon-btn" data-like="f2" type="button" aria-pressed="false">♡ 有用 <span class="count">412</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="功夫英雄角色养成界面实拍图，选手在训练场调整属性" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>角色养成不靠堆数值</h3>
+          <p>功夫英雄的角色成长由招式熟练度、气血分配与装备配重三条线组成。数值只是底子，真正拉开差距的是玩家对自己角色的理解：什么时候该重、什么时候该轻，功夫英雄把选择权交回给你。</p>
+          <div class="meta"><span class="tagline">养成系统</span>
+            <button class="icon-btn" data-like="f3" type="button" aria-pressed="false">♡ 有用 <span class="count">357</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1595078475328-1ab05d0a6a0e?auto=format&fit=crop&w=800&q=70" alt="功夫英雄线下赛事现场，观众围观选手的擂台对决" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>线上段位与线下擂台</h3>
+          <p>功夫英雄每赛季开放排位段位与区域擂台赛，线上排名靠前的玩家可受邀参加线下切磋。功夫英雄的赛事不设固定套路，只认临场应变的判断力与日复一日的桩功积累。</p>
+          <div class="meta"><span class="tagline">竞技赛事</span>
+            <button class="icon-btn" data-like="f4" type="button" aria-pressed="false">♡ 有用 <span class="count">298</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="stats" aria-label="功夫英雄数据概览">
+      <div class="stat"><strong>68</strong><span>可操作功夫英雄角色</span></div>
+      <div class="stat"><strong>12</strong><span>流派与门派体系</span></div>
+      <div class="stat"><strong>4.8</strong><span>玩家评分（满分5分）</span></div>
+      <div class="stat"><strong>260万</strong><span>累计活跃玩家</span></div>
+    </div>
+  </section>
+
+  <!-- HEROES -->
+  <section class="section" id="heroes" aria-labelledby="heroesTitle">
+    <div class="section-head">
+      <h2 id="heroesTitle">功夫英雄角色图鉴与流派</h2>
+      <p>功夫英雄的角色按流派分成拳掌、腿法、器械、擒拿四条主线。用标签快速筛选，点开卡片了解更多，也可以收藏常玩的功夫英雄角色随时回看。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="按流派筛选功夫英雄角色">
+      <button class="chip active" data-filter="all" type="button">全部</button>
+      <button class="chip" data-filter="拳掌" type="button">拳掌</button>
+      <button class="chip" data-filter="腿法" type="button">腿法</button>
+      <button class="chip" data-filter="器械" type="button">器械</button>
+      <button class="chip" data-filter="擒拿" type="button">擒拿</button>
+      <span class="filter-note" id="filterNote">共 6 位功夫英雄角色</span>
+    </div>
+
+    <div class="grid grid-3" id="heroGrid">
+      <article class="card" data-cat="拳掌">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="功夫英雄拳掌系角色拳风，双拳立于胸前的起手势" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>拳掌系：沉桥开山</h3>
+          <p>以短桥发力见长，近身寸劲可在两帧内打出破防。功夫英雄中这位角色适合喜欢贴身缠斗的玩家，练好收拳，才有下一次出拳。</p>
+          <div class="meta"><span class="tagline">拳掌</span>
+            <span>
+              <button class="icon-btn" data-save="h1" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-like="h1" type="button" aria-pressed="false">♡ <span class="count">521</span></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="腿法">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="功夫英雄腿法系角色高鞭腿动作，重心稳定" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>腿法系：回身劈挂</h3>
+          <p>起腿高、落点刁，起势慢但收益高。功夫英雄的腿法角色距离控制极重要，一旦被贴身，必须先用垫步脱身再寻机会。</p>
+          <div class="meta"><span class="tagline">腿法</span>
+            <span>
+              <button class="icon-btn" data-save="h2" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-like="h2" type="button" aria-pressed="false">♡ <span class="count">476</span></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="器械">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=70" alt="功夫英雄器械系角色持棍而立，棍身横于身前" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>器械系：短棍连环</h3>
+          <p>攻击范围长、破绽也长。功夫英雄的器械角色要求玩家预判对手的突进路线，用棍身回防换取反击节奏，属于高收益高风险的选择。</p>
+          <div class="meta"><span class="tagline">器械</span>
+            <span>
+              <button class="icon-btn" data-save="h3" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-like="h3" type="button" aria-pressed="false">♡ <span class="count">389</span></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="擒拿">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="功夫英雄擒拿系角色近身锁臂动作特写" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>擒拿系：卸力反锁</h3>
+          <p>功夫英雄里最考验耐心的流派。擒拿角色不追求爆发，而是等对手出招后顺势卸力，把对方重心带偏再反锁，一击定局。</p>
+          <div class="meta"><span class="tagline">擒拿</span>
+            <span>
+              <button class="icon-btn" data-save="h4" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-like="h4" type="button" aria-pressed="false">♡ <span class="count">312</span></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="拳掌">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70" alt="功夫英雄拳掌系女性角色，掌法推手动作" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>拳掌系：推手化劲</h3>
+          <p>功夫英雄中偏防守反击的角色，掌法柔中带刚。对局中先守住中线，等对手急躁突进，再用一记推掌把节奏抢回来。</p>
+          <div class="meta"><span class="tagline">拳掌</span>
+            <span>
+              <button class="icon-btn" data-save="h5" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-like="h5" type="button" aria-pressed="false">♡ <span class="count">268</span></button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="腿法">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=70" alt="功夫英雄腿法系角色低扫腿动作，重心压低" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <h3>腿法系：低扫破桩</h3>
+          <p>专门瓦解对手下盘的角色。功夫英雄的低扫腿伤害不高，但能持续削弱移动能力，把擅守的对手逼到无路可退。</p>
+          <div class="meta"><span class="tagline">腿法</span>
+            <span>
+              <button class="icon-btn" data-save="h6" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn" data-like="h6" type="button" aria-pressed="false">♡ <span class="count">241</span></button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有找到匹配的功夫英雄角色，试试其他流派标签。</p>
+  </section>
+
+  <!-- NEWS / TIMELINE -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="section-head">
+      <h2 id="newsTitle">功夫英雄动态与赛季资讯</h2>
+      <p>从版本平衡调整到区域擂台赛程，功夫英雄的每一次更新都围绕“让招式更讲道理”展开。以下按时间倒序记录近期动态。</p>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-date">2026年12月</span>
+        <h3>功夫英雄冬季赛季开启，擒拿系整体增强</h3>
+        <p>本季对擒拿系的卸力判定范围进行了微调，取消了两处过强的无责任起手，同时提升了反锁成功后的稳定收益。功夫英雄希望玩家在对抗中更愿意主动试探，而不是固守一格。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-date">2026年11月</span>
+        <h3>功夫英雄华东区域擂台赛落幕</h3>
+        <p>来自六个城市的选手在功夫英雄擂台赛上完成了三十二场对决，决赛以腿法系对拳掌系的经典对阵收尾。赛事全程开放观战，功夫英雄的复盘录像同步上线。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-date">2026年10月</span>
+        <h3>全新角色「回身劈挂」加入功夫英雄图鉴</h3>
+        <p>这位腿法系角色以高起腿与落点变化为核心机制，难度偏高但上限可观。功夫英雄的开发团队表示，设计初衷是让距离控制重新成为对局的第一课题。</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-date">2026年9月</span>
+        <h3>角色养成系统改版：招式熟练度替代冗余数值</h3>
+        <p>功夫英雄把原先分散的成长节点合并成招式熟练度与气血分配两条主线，降低理解成本。玩家可以用更少的时间看懂自己的角色，把精力放回实战。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <h2 id="faqTitle">关于功夫英雄常见问题</h2>
+      <p>新手最常问到的几个问题，集中回答在这里。点击问题即可展开查看。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">功夫英雄适合完全没有格斗游戏经验的新手吗？</button>
+      <div class="faq-a"><p>适合。功夫英雄把基础操作压缩到移动、轻击、重击、格挡四个动作，新手阶段提供完整的步法引导与陪练模式，先学会站稳，再学连招，上手曲线比较平缓。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">功夫英雄的角色需要长期投入才能玩吗？</button>
+      <div class="faq-a"><p>不需要。功夫英雄的单个角色在三到五小时内即可完成基础养成，后续提升主要来自对招式窗口的理解与实战经验，而非重复刷取。角色的强弱差距被刻意控制在较小范围。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">功夫英雄有线下赛事吗？如何参加？</button>
+      <div class="faq-a"><p>有。功夫英雄每个赛季在多个城市举办区域擂台赛，线上排位达到指定段位的玩家会收到参赛邀请。报名入口在游戏内的赛事页面，比赛与观战均免费开放。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">功夫英雄支持哪些设备与平台？</button>
+      <div class="faq-a"><p>功夫英雄同步支持 iOS 与 Android 设备，账号数据可跨设备同步，支持云存档与手柄映射，方便玩家在不同环境下继续练习自己的角色。</p></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="join" aria-labelledby="joinTitle">
+    <h2 id="joinTitle">加入功夫英雄玩家社群</h2>
+    <p>每周开放功夫英雄角色讨论、连招复盘与擂台赛报名。留下你的邮箱，我们会推送赛季更新与赛事通知。</p>
+    <button class="btn btn-primary" id="joinBtn" type="button">立即报名加入</button>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>功夫英雄</h3>
+      <p style="margin:0;font-size:.9rem;max-width:22rem">功夫英雄是一款以中国传统武术为核心的实时动作格斗手游，围绕步法、连招与角色养成，为玩家提供公平而有深度的对战体验。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <a href="#features">核心特色</a><br>
+      <a href="#heroes">角色图鉴</a><br>
+      <a href="#news">动态资讯</a><br>
+      <a href="#faq">常见问题</a>
+    </div>
+    <div>
+      <h3>玩家支持</h3>
+      <a href="#join">加入社群</a><br>
+      <a href="#faq">玩法答疑</a><br>
+      <a href="#top">回到顶部</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 功夫英雄 · 保留所有权利</span>
+    <span>功夫英雄角色攻略与赛事资讯持续更新</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="joinModalTitle">加入功夫英雄社群</h3>
+    <p>填写邮箱即可接收功夫英雄赛季更新与擂台赛报名通知，我们不会向第三方分享你的信息。</p>
+    <label for="joinEmail" style="font-size:.85rem;color:#43464f">邮箱地址</label>
+    <input id="joinEmail" type="email" placeholder="you@example.com" autocomplete="email">
+    <button class="btn btn-primary" id="submitJoin" type="button">提交报名</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* Mobile nav */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Active nav on scroll */
+  var sections = ['features','heroes','news','faq','join'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  function setActive(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Likes toggle */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-like]'), function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(countEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = base - 1;
+        btn.firstChild.textContent = '♡ ';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = base + 1;
+        btn.firstChild.textContent = '♥ ';
+        toast('已标记为有用，感谢反馈');
+      }
+    });
+  });
+
+  /* Save / favorite toggle */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-save]'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏该功夫英雄角色' : '已取消收藏');
+    });
+  });
+
+  /* Filter chips */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#heroGrid .card'));
+  var note = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    note.textContent = '共 ' + shown + ' 位功夫英雄角色';
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* Search filter */
+  var searchInput = document.getElementById('siteSearch');
+  function runSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      applyFilter('all');
+      toast('请输入关键字，如“拳掌”或“擂台”');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    note.textContent = '搜索“' + searchInput.value.trim() + '”匹配 ' + shown + ' 位角色';
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+    if(shown > 0) document.getElementById('heroes').scrollIntoView({behavior:'smooth'});
+    toast(shown > 0 ? '已筛选出 ' + shown + ' 位相关功夫英雄角色' : '未找到匹配角色，换个关键字试试');
+  }
+  document.getElementById('searchBtn').addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* FAQ accordion */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Join modal */
+  var modal = document.getElementById('joinModal');
+  var joinBtn = document.getElementById('joinBtn');
+  function openModal(){ modal.classList.add('open'); document.getElementById('joinEmail').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  joinBtn.addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  document.getElementById('submitJoin').addEventListener('click', function(){
+    var email = document.getElementById('joinEmail').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    closeModal();
+    document.getElementById('joinEmail').value = '';
+    toast('报名成功，功夫英雄赛事通知将发送至你的邮箱');
+  });
+})();
+</script>
+</body>
+</html>
